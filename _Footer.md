@@ -1,0 +1,1 @@
+[Class](https://github.com/V1ola1ne/Download-Files-PS-Module/wiki/Class)
