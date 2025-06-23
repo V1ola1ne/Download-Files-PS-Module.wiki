@@ -5,11 +5,25 @@
 inside this class are currently two methods, which both accept the same parameters
 Calling the function and providing bot Parameters executes all tasks within the methods.
 
-## Method **static** [_object_] **FileDownload**([_string_]**$uri**, [_string_]**$DownloadPath**)
+## Method 
+### **FileDownload**()
+
+Method-Type:\
+`static`
+
+return Object-Type:\
+`object`\
+<br/>
+Parameter:\
+`[string]uri`\
+`[string]DownloadPath`\
+
+complete Method:\
+`static [object] FileDownload([string]$uri,[string]$DownlaodPath)`
 
 Calling this method creates a new Threaded-Job, which starts a Web-Request and is then returned, outside of the class\
 
-### How exactly does the Method work?
+**How exactly does the Method work?**
 
 First a Thread-Job gets created, which immediately is assigned as the return value
 <br/>
@@ -32,17 +46,31 @@ Using the Specified Parameters, a web request is initiated and its output is dir
 
 ***
 
-### Why use a Threaded-Job?
+###Why use a Threaded-Job?
 
 Using a Threaded-Job can increase your Download Speed by at-least 10x and make your Download Adjacent to your connection Speed.\
 <br/>
 However this will only work, when requesting a file Download, over Network.\
 <br/>
 Using this Method with Plain-Text web request, will do nothing for your request times, and even slow them down.\
+For more information see [Thread-Job](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_thread_jobs?view=powershell-7.5)
 
 ***
 
-## Method **static** [_object_] **ZipDownload**([_string_]**$uri**, [_string_]**$DownloadPath**)
+### ZipDownload()
+
+Method-Type:\
+`static`
+
+return Object-Type:\
+`object`\
+<br/>
+Parameter:\
+`[string]uri`\
+`[string]DownloadPath`\
+
+complete Method:\
+`static [object] ZipDownload([string]$uri,[string]$DownloadPath)`
 
 Calling this method essentially does the same as FileDownload([string]$uri, [string]$DownloadPath).\
 Additionally it will also extract an Archive, and delete the Archive File, leaving only the extracted Folder
