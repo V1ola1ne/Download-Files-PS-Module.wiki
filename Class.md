@@ -46,7 +46,7 @@ Using the Specified Parameters, a web request is initiated and its output is dir
 
 ***
 
-###Why use a Threaded-Job?
+### Why use a Threaded-Job?
 
 Using a Threaded-Job can increase your Download Speed by at-least 10x and make your Download Adjacent to your connection Speed.\
 <br/>
