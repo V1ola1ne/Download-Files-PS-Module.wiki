@@ -1,6 +1,6 @@
 # DownloadFile
 
-**How does it Work?
+**How does it Work?**
 
 inside this class are currently two methods, which both accept the same parameters
 Calling the function and providing bot Parameters executes all tasks within the methods.
