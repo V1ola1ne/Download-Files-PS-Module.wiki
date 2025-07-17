@@ -13,3 +13,9 @@ All of this introduces a small extra cost, which in turn slows down the download
 By just using the Download portio of the module, you may be able to decrease the download times a bit.\
 But keep in mind, that I was really focused on efficient execution, when writing this module and that,\
 you the speed increase may be almost negligable
+
+
+### When should I use this module over Invoke-WebRequest?
+
+If you have set your processor-scheduling under "Advanced-System-Settings/Advanded/Performance/Settings/Advanced" to optimize for Programs. Or,\
+if you have more than one File, that you want to download simultaneously.\
