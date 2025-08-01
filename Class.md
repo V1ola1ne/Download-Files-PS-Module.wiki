@@ -84,8 +84,3 @@ Using this Method with Plain-Text web request, will do nothing for your request 
 For more information see [Thread-Job](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_thread_jobs?view=powershell-7.5)
 
 ***
-
-### Additional Lines
-
-`Expand-Archive -Path $DownloadPath -DestinationPath $DownloadPath.replace(".zip", '')`<br/>
-`[System.IO.File]::Delete("DownloadPath")`
