@@ -2,13 +2,16 @@
 
 **How does it Work?**
 
+**In the current Version (pre 1.0.4) the Class again consists of two Methods which do essentialy the same\
+the Only difference is, that one Version does use Thread-Jobs and the other does not**
+
 **In 1.0.2 the Class got reduced to a single method, which now also includes the name selection**
 
 inside this class are currently two methods, which both accept the same parameters\
 Calling the function and providing bot Parameters executes all tasks within the methods.
 
 ## Method 
-### **FileDownload**()
+### ***FileDownload**()
 
 Method-Type:\
 `static`
@@ -19,16 +22,18 @@ return Object-Type:\
 Parameter:\
 `[string]uri`\
 `[string]DownloadPath`\
-`[string]FileName`
+`[string]FileName`\
+`[bool]uzip`\
+`[array]def`
 
 complete Method:\
-`static [object] FileDownload([string]$uri, [string]$DownlaodPath, [string]$FileName)`
+`static [object] *FileDownload([string]$uri, [string]$DownlaodPath, [string]$FileName, [bool]$uzip, [array]$def)`
 
 Calling this method creates a new Threaded-Job, which starts a Web-Request and is then returned, outside of the class\
 
 **How exactly does the Method work?**
 
-First a Thread-Job gets created, which immediately is assigned as the return value
+First a Thread-Job gets created, which immediately is assigned as the return value (**This part is missing from the Unthreaded Version.**)
 <br/>
 
  `return Start-ThreadJob {}`
@@ -41,7 +46,8 @@ The the Method Parameters are assigned to the Job
 `$DownloadDirectory = $Using:DownloadDirectory`<br/>
 `$tmp = $Using:tmp`<br/>
 `$FileName = $Using:FileName`<br/>
-`$UnZip = $Using:UnZip`<br/>
+`$UnZip = $Using:uZip`<br/>
+`${function:Get-NameFromRequest}, ${function:Get-FileNameFromURI} = $Using:def`<br/>
 <br/>
 
 Using the Specified Parameters, a web request is initiated and saved to a variable
